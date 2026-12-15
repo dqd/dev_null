@@ -20,3 +20,9 @@ services:
       # Only needed when there is more than one *.conf file in the repository.
       # LIMNORIA_CONFIG: /home/bot/dev_null.conf
       TZ: ${TZ:-UTC}
+    network_mode: host
+    user: "1001:1001"
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
